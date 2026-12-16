@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" fill="#f6ffff">
+  <defs>
+    <filter id="halo" x="-30%" y="-40%" width="160%" height="180%">
+      <feGaussianBlur stdDeviation="3.2"/>
+    </filter>
+    <g id="strand">
+      <g fill="none" stroke="white" stroke-width="1.6">
+        <path d="M-10 83 42 97M61 106l43 26m17-5 31-40m17-5 47 25m6 14-32 42m-58-18 41 23m-57-15-15 40m88-12 30 54m12 13 58 14m-44-20 43 11m-1-57-47 37m16-36-39-20m-38-93 17-43m-30 39 18-44m-24-18L119-9M237 106l41-21 47 18 44-36m-6-13L342 4m14 46L335 6M387 69l43 23m14-7 41-43m-43 63-1 52-52 36m46-42-42 28m-18 13-39-23m-8-15v-39m7 32v-32M454 157l43 22m16-6 36-31m-56 48-8 48m16-44-7 47m73-109 28-43m-32 62 35 28m19 7 38-17m-272 42-13 60m-12 13-45 2"/>
+        <path stroke-width="1" opacity=".6" d="m67 85 1-52 50-35m177 95-9 53m208-118 8-43m92 93-14-54m19 64 58 2m-93 44-21-58m-87 15 28-32M44 110l-15 44m33-48 16 54"/>
+      </g>
+      <g font-family="Arial,sans-serif" font-size="19" text-anchor="middle">
+        <text x="52" y="106">C</text><text x="114" y="145">N</text>
+        <text x="161" y="87">C</text><text x="189" y="26">O</text>
+        <text x="99" y="209">H</text><text x="183" y="179">C</text>
+        <text x="227" y="119">H</text><text x="228" y="246">C</text>
+        <text x="299" y="265">H</text><text x="326" y="174">N</text>
+        <text x="375" y="69">C</text><text x="442" y="100">H</text>
+        <text x="381" y="205">C</text><text x="486" y="260">O</text>
+        <text x="505" y="190">C</text><text x="558" y="145">N</text>
+        <text x="607" y="191">H</text><text x="489" y="43">H</text>
+        <text x="369" y="288">H</text><text x="600" y="87">C</text>
+      </g>
+    </g>
+  </defs>
+  <use href="#strand" filter="url(#halo)"/>
+  <use href="#strand" opacity=".83"/>
+</svg>

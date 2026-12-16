@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 156" fill="#f7ffff" font-family="monospace" font-size="10">
+  <g opacity=".7">
+    <text x="172" y="23">[A]</text><text x="172" y="42">[A]</text>
+    <text x="223" y="49">[T]</text><text x="329" y="34">[C]</text>
+    <text x="118" y="95">[G]</text><text x="221" y="96">[A]</text>
+    <text x="177" y="73">+</text><text x="290" y="56">+</text>
+  </g>
+  <g fill="none" stroke="white" stroke-width=".65" opacity=".58">
+    <path d="M116 75h108m19-5h70M72 104h116M39 109h89m11 0h67m-169 4h114m4 0h73m-172 5h88"/>
+    <path stroke-width="2.2" d="M119 102h41m15 0h49m14-35h68M45 107h40m29 7h66m62-35h28"/>
+    <path stroke-dasharray=".8 1.8" stroke-width="4.5" d="M42 103h99m4 0h72m-13-29h46m-10-5h75M48 114h146"/>
+    <path d="m68 90 9-8 8 8-8 9Zm114-19 9-9 9 9-9 8Zm8-17v30m-17-13h32"/>
+  </g>
+  <g font-size="5.5" opacity=".8"><text x="229" y="110">GCCATCG — AGCC · T</text><text x="76" y="125">AG  TCAG  G ACT AC CTG</text><text x="313" y="68">[A]</text></g>
+</svg>

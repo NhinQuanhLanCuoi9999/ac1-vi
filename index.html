@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Assassin’s Creed Việt hóa · Director’s Cut Edition cho PC</title>
+  <meta name="description" content="Tải miễn phí bản Việt hóa Assassin’s Creed 1 cho Windows của @naphelem. Xem ảnh trong game và hướng dẫn cài phụ đề, giao diện cùng nhật ký tiếng Việt.">
+  <meta name="theme-color" content="#e6f0f4">
+  <meta property="og:title" content="Assassin’s Creed Việt hóa · Director’s Cut Edition">
+  <meta property="og:description" content="Theo chân Altaïr về Thánh Địa năm 1191 với phụ đề và giao diện tiếng Việt. Bản Việt hóa miễn phí cho PC của @naphelem.">
+  <meta property="og:image" content="https://nhinquanhlancuoi9999.github.io/ac1-vi/image/background.png">
+  <link rel="icon" href="art/crest.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="image/background.png">
+  <link rel="preload" as="font" type="font/woff2" href="fonts/EBGaramond-Medium.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="fonts/Montserrat-Medium.woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="site.js"></script>
+  <script defer src="releases.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="download" viewBox="0 0 24 24">
+      <path d="M12 2v13M6.5 9.5 12 15l5.5-5.5M3 14v6h18v-6"/>
+    </symbol>
+    <symbol id="github" viewBox="0 0 24 24">
+      <path fill="currentColor" stroke="none" d="M12 .5C5.4.5 0 5.9 0 12.5c0 5.3 3.44 9.8 8.2 11.4.6.1.82-.26.82-.58v-2.24c-3.34.73-4.04-1.42-4.04-1.42-.54-1.38-1.33-1.75-1.33-1.75-1.09-.75.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .1-.78.41-1.31.76-1.61-2.66-.31-5.46-1.33-5.46-5.94 0-1.31.47-2.39 1.24-3.23-.13-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.51 11.51 0 0 1 6 0c2.29-1.55 3.29-1.23 3.29-1.23.66 1.66.25 2.88.12 3.18a4.66 4.66 0 0 1 1.24 3.23c0 4.62-2.8 5.63-5.47 5.93.43.37.81 1.1.81 2.22v3.3c0 .32.22.7.83.58A12 12 0 0 0 24 12.5C24 5.9 18.6.5 12 .5Z"/>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 32 20"><path d="M1 10h29m-9-8 9 8-9 8"/></symbol>
+    <symbol id="out" viewBox="0 0 16 16"><path d="M2 14 14 2M3 2h11v11"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+    <symbol id="quill" viewBox="0 0 32 32">
+      <path d="M2 30 22 10M8 24c-1-8 3-13 8-16L15 12l4-6C22 4 27 2 30 2c-1 5-2 9-5 13l-5 1 3 1c-4 4-9 6-15 7Z"/>
+    </symbol>
+  </svg>
+  <a class="skip" href="#tong-quan">Đến nội dung chính</a>
+
+  <header class="topbar">
+    <div class="top-inner">
+      <a class="brand" href="#tong-quan" aria-label="Assassin’s Creed Việt hóa, về đầu trang">
+        <img src="art/crest.svg" width="38" height="46" alt="">
+      </a>
+      <nav class="navigation" id="navigation" aria-label="Điều hướng chính">
+        <a href="#tong-quan" aria-current="location">Tổng quan</a>
+        <a href="#hinh-anh">Hình ảnh</a>
+        <a href="#cai-dat">Cài đặt</a>
+        <a href="#hoi-dap">Hỏi đáp</a>
+      </nav>
+      <div class="header-tools">
+        <a class="count" href="https://github.com/NhinQuanhLanCuoi9999/ac1-vi/releases" title="Tổng lượt tải bộ cài trên GitHub">
+          <svg class="icon" aria-hidden="true"><use href="#download"/></svg>
+          <span><strong id="total" aria-live="polite">…</strong> lượt tải</span>
+        </a>
+        <a class="github" href="https://github.com/NhinQuanhLanCuoi9999/ac1-vi" aria-label="Dự án trên GitHub">
+          <svg class="icon" aria-hidden="true"><use href="#github"/></svg>
+          <span>GitHub</span>
+          <svg class="icon ext" aria-hidden="true"><use href="#out"/></svg>
+        </a>
+        <button class="menu-toggle" hidden type="button" aria-label="Mở menu" aria-controls="navigation" aria-expanded="false"><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="tong-quan" aria-labelledby="game-title">
+      <div class="landscape" aria-hidden="true"></div>
+      <div class="animus" aria-hidden="true">
+        <div class="chemistry"></div>
+        <div class="genome"></div>
+        <div class="motes"></div>
+      </div>
+
+      <div class="intro">
+        <h1 id="game-title">
+          <img class="wordmark" src="art/assassins-creed.svg" alt="Assassin’s Creed" width="360" height="170">
+          <span class="vi-title"><i></i>Việt hóa<i></i></span>
+        </h1>
+        <p class="lede">Theo chân Altaïr về Thánh Địa năm 1191 với phụ đề, nhật ký và chỉ dẫn bằng tiếng Việt.</p>
+        <a class="download" data-installer href="https://github.com/NhinQuanhLanCuoi9999/ac1-vi/releases/latest/download/AC1_VietHoa_Setup.exe">
+          <svg class="icon" aria-hidden="true"><use href="#download"/></svg>
+          <span>Tải miễn phí</span>
+          <span class="version" data-version hidden></span>
+        </a>
+        <p class="platform">Director’s Cut Edition <i></i> Windows PC <span data-size hidden></span></p>
+      </div>
+
+      <div class="hero-foot">
+        <a class="descend" href="#hinh-anh" aria-label="Xem hình ảnh trong game">
+          <svg viewBox="0 0 48 36" aria-hidden="true"><path d="m5 8 19 15L43 8M13 22l11 9 11-9"/><path d="m24 3 4 5-4 5-4-5Z" fill="currentColor"/></svg>
+        </a>
+        <p class="credit"><svg class="icon" aria-hidden="true"><use href="#quill"/></svg>Việt hóa bởi <strong>@naphelem.</strong></p>
+      </div>
+    </section>
+
+    <section class="memories dark" id="hinh-anh" aria-label="Hình ảnh trong game">
+      <div class="spread gallery">
+        <div class="gallery-media">
+          <div class="screen">
+            <a class="scene" href="image/thoai.png">
+              <img src="image/thoai.png" width="1136" height="631" alt="Al Mualim quở trách Altaïr trong thư viện ở Masyaf. Tên người nói và phụ đề tiếng Việt nằm trong khung viền vàng.">
+            </a>
+            <a class="scene" href="image/thoai1.png" hidden>
+              <img src="image/thoai1.png" width="1136" height="631" loading="lazy" alt="Animus hướng dẫn cách giữ trạng thái Ẩn Danh bằng khung chữ màu xanh.">
+            </a>
+            <a class="scene" href="image/ui.png" hidden>
+              <img src="image/ui.png" width="1112" height="612" loading="lazy" alt="Thông báo Bị Lộ cùng hướng dẫn thoát khỏi tầm mắt lính gác và các phím thao tác bằng tiếng Việt.">
+            </a>
+            <a class="scene" href="image/pause.png" hidden>
+              <img src="image/pause.png" width="1887" height="990" loading="lazy" alt="Màn hình tạm dừng với mục tiêu ở đền thờ Solomon, bản đồ và nhật ký ký ức.">
+            </a>
+            <span class="zoom-icon"><svg class="icon" aria-hidden="true"><use href="#expand"/></svg></span>
+          </div>
+          <div class="filmstrip" aria-label="Chọn hình ảnh">
+            <a href="image/thoai.png" aria-label="Ảnh 1, Lời thầy ở Masyaf" aria-current="true"><img src="image/thoai.png" alt="" fetchpriority="low"></a>
+            <a href="image/thoai1.png" aria-label="Ảnh 2, Tiếng nói của Animus"><img src="image/thoai1.png" alt="" fetchpriority="low"></a>
+            <a href="image/ui.png" aria-label="Ảnh 3, Khi bị phát hiện"><img src="image/ui.png" alt="" fetchpriority="low"></a>
+            <a href="image/pause.png" aria-label="Ảnh 4, Nhật ký ký ức"><img src="image/pause.png" alt="" fetchpriority="low"></a>
+          </div>
+        </div>
+        <div class="gallery-copy">
+          <div class="eyebrow">Hình ảnh trong game</div>
+          <div class="captions" aria-live="polite" aria-atomic="true">
+            <article>
+              <h2>Lời thầy ở Masyaf</h2>
+              <p>Ở Masyaf, Altaïr xưng “con”, gọi Al Mualim là “Sư phụ”. Hơn tám thế kỷ sau, câu hỏi “Cậu ổn chứ?” của Lucy đưa ta trở về bên Desmond trong phòng thí nghiệm.</p>
+              <p>Bạn vẫn nghe giọng gốc của từng nhân vật. Phụ đề tiếng Việt theo sát nhịp nói trong 2.657 lượt thoại và giữ cách xưng hô riêng của mỗi thời.</p>
+            </article>
+            <article hidden>
+              <h2>Tiếng nói của Animus</h2>
+              <p>Khi Altaïr bước vào đám đông, Animus nhắc bạn cách ẩn mình. Những lời chỉ dẫn hiện trong khung xanh, tách biệt với viền vàng của lời thoại ở Thánh Địa.</p>
+              <p>Tên người nói nằm ngay trên câu thoại. Muốn tự chọn kiểu khung, bạn chỉ cần nhấn <kbd>F8</kbd> trong lúc chơi.</p>
+            </article>
+            <article hidden>
+              <h2>Khi bị phát hiện</h2>
+              <p>Lính gác đã trông thấy bạn. Ngay bên trái màn hình, lời nhắc chỉ cách cắt đuôi họ qua những góc phố và mái nhà.</p>
+              <p>Từ một cú nhảy đến động tác hòa vào đám đông, tên thao tác ở góc phải thay đổi theo tình huống. Cả tên nút lẫn hướng dẫn đều được dịch sang tiếng Việt.</p>
+            </article>
+            <article hidden>
+              <h2>Nhật ký ký ức</h2>
+              <p>Đang tìm đường vào đền thờ Solomon mà quên mất mục tiêu? Hãy tạm dừng để đọc lại nhiệm vụ, mở nhật ký hoặc tra bản đồ.</p>
+              <p>Hơn 2.300 dòng chữ trên giao diện đã được chuyển sang tiếng Việt. Bốn bộ phông chữ có đủ dấu, từ dòng chú thích nhỏ trên bản đồ đến tiêu đề của từng khối ký ức.</p>
+            </article>
+          </div>
+          <div class="gallery-controls" hidden>
+            <button type="button" data-step="-1" aria-label="Ảnh trước"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+            <span class="number"><b data-index>01</b> <i></i> 04</span>
+            <button type="button" data-step="1" aria-label="Ảnh sau"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="install paper" id="cai-dat" aria-labelledby="guide-title">
+      <div class="spread">
+        <div class="guide-intro">
+          <div class="eyebrow">Director’s Cut Edition</div>
+          <h2 id="guide-title">Hướng dẫn cài đặt</h2>
+          <p>Bạn cần cài sẵn <strong>Assassin’s Creed – Director’s Cut Edition</strong> bản 1.02 trên Windows. Bản Việt hóa hỗ trợ cả DirectX&nbsp;9 và DirectX&nbsp;10.</p>
+          <a class="download" data-installer href="https://github.com/NhinQuanhLanCuoi9999/ac1-vi/releases/latest/download/AC1_VietHoa_Setup.exe">
+            <svg class="icon" aria-hidden="true"><use href="#download"/></svg>
+            <span>Tải bản Việt hóa</span>
+            <span class="version" data-version hidden></span>
+          </a>
+          <a class="minor-link" href="https://github.com/NhinQuanhLanCuoi9999/ac1-vi/releases/latest">Chi tiết phiên bản trên GitHub<svg class="icon ext" aria-hidden="true"><use href="#out"/></svg></a>
+        </div>
+        <ol class="steps">
+          <li>
+            <h3>Mở bộ cài</h3>
+            <p>Thoát hẳn trò chơi rồi mở tệp <strong data-filename>AC1_VietHoa_Setup.exe</strong> vừa tải. Nhấn <strong>Tiếp</strong>, đọc điều khoản và đánh dấu vào ô xác nhận nếu bạn đồng ý.</p>
+          </li>
+          <li>
+            <h3>Chọn thư mục trò chơi</h3>
+            <p>Nhấn <strong>Duyệt</strong> và chọn thư mục chứa <strong>AssassinsCreed_Dx9.exe</strong> hoặc <strong>AssassinsCreed_Dx10.exe</strong>.</p>
+            <p>Nếu chơi qua Steam, nhấp chuột phải vào tên game trong thư viện, chọn <strong>Quản lý</strong> rồi <strong>Duyệt tệp cục bộ</strong> để tìm đúng thư mục.</p>
+          </li>
+          <li>
+            <h3>Cài đặt và vào game</h3>
+            <p>Phụ đề, giao diện và phông chữ đã được chọn sẵn. Ở bước 4, bạn có thể chọn thêm <strong>Detection INI</strong> để dịch cả công cụ cấu hình. Kiểm tra lại thư mục rồi nhấn <strong>Cài đặt</strong>.</p>
+            <p>Khi bộ cài báo hoàn tất, mở trò chơi như thường lệ.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="questions paper" id="hoi-dap" aria-labelledby="faq-title">
+      <div class="spread">
+        <div>
+          <div class="eyebrow">Hỏi đáp</div>
+          <h2 id="faq-title">Câu hỏi thường gặp</h2>
+          <a class="minor-link" href="https://github.com/NhinQuanhLanCuoi9999/ac1-vi/issues/new">Gửi góp ý hoặc báo lỗi<svg class="icon ext" aria-hidden="true"><use href="#out"/></svg></a>
+        </div>
+        <div class="answers">
+          <details>
+            <summary>Bộ cài có kèm trò chơi không?</summary>
+            <p>Bộ cài miễn phí này chỉ bổ sung tiếng Việt cho phần Assassin’s Creed đầu tiên trên PC. Bạn cần cài trò chơi trước khi chạy bản Việt hóa.</p>
+          </details>
+          <details>
+            <summary>Game có lồng tiếng Việt không?</summary>
+            <p>Nhân vật vẫn nói bằng giọng gốc. Bạn theo dõi lời thoại qua phụ đề tiếng Việt, kể cả khi câu chuyện chuyển từ thời Altaïr sang thời Desmond.</p>
+          </details>
+          <details>
+            <summary>Làm sao để đổi khung phụ đề?</summary>
+            <p>Nhấn <kbd>F8</kbd> để lần lượt chọn khung Trung cổ, khung Animus hoặc chế độ tự đổi theo bối cảnh. Nhấn <kbd>F1</kbd> để xem hoặc ẩn thanh trạng thái.</p>
+          </details>
+          <details>
+            <summary>Tôi đã cài phụ đề cũ thì sao?</summary>
+            <p>Nếu phát hiện SubtitleSynchAC1, bộ cài sẽ sao lưu bản phụ đề cũ để tránh hiện hai lớp chữ. Nếu bạn dùng thêm bản chỉnh sửa khác, hãy sao lưu các tệp liên quan trước khi cài.</p>
+          </details>
+          <details>
+            <summary>Làm cách nào để gỡ bản Việt hóa?</summary>
+            <p>Thoát game, mở lại bộ cài và chọn <strong>Gỡ bản Việt hóa đã cài bằng trình này</strong> ở bước đầu tiên. Chọn đúng thư mục game rồi xác nhận gỡ để khôi phục các tệp đã sao lưu.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="dark">
+    <div class="footer-inner">
+      <img src="art/crest.svg" alt="" width="32" height="39">
+      <p>Bản Việt hóa cộng đồng do <strong>@naphelem.</strong> thực hiện.<br>Assassin’s Creed thuộc Ubisoft. Dự án độc lập và phi thương mại.</p>
+      <a href="#tong-quan">Về đầu trang <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+  </footer>
+
+  <dialog class="lightbox" aria-labelledby="lightbox-title">
+    <div class="lightbox-header">
+      <span id="lightbox-title" aria-live="polite"></span>
+      <button type="button" class="magnify" aria-label="Phóng to chi tiết" aria-pressed="false" title="Phóng to chi tiết">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="10" cy="10" r="7.5"/><path d="m16 16 6 6M6 10h8"/><path class="vertical" d="M10 6v8"/>
+        </svg>
+      </button>
+      <button type="button" class="close" aria-label="Đóng ảnh" autofocus><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18 M21 3 3 21"/></svg></button>
+    </div>
+    <div class="lightbox-stage" tabindex="0" aria-label="Xem chi tiết ảnh"><img alt=""></div>
+    <div class="gallery-controls">
+      <button type="button" data-step="-1" aria-label="Ảnh trước"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+      <span class="number"><b data-index>01</b> <i></i> 04</span>
+      <button type="button" data-step="1" aria-label="Ảnh sau"><svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+  </dialog>
+</body>
+</html>
