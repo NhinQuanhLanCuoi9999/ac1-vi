@@ -6,7 +6,9 @@
 
 **Tác giả Việt hóa** `@naphelem.`
 
-[Phụ đề](#phụ-đề) · [Giao diện](#giao-diện) · [Góp ý](#góp-ý)
+**[Tải bản Việt hóa v1.0.2 cho Windows (EXE · 9,90 MiB)](https://github.com/NhinQuanhLanCuoi9999/ac1-vi/releases/download/v1.0.2/AC1_VietHoa_Setup.exe)**
+
+[Cài đặt](#cài-đặt) · [Phụ đề](#phụ-đề) · [Giao diện](#giao-diện) · [Góp ý](#góp-ý)
 
 ![Altaïr tung mình trên những mái nhà trong thành](assets/background.png)
 
@@ -14,7 +16,17 @@
 
 Theo chân Altaïr qua những ký ức năm 1191 và trở về phòng thí nghiệm cùng Desmond năm 2012. Bản Việt hóa giữ nguyên giọng thoại tiếng Anh, thêm phụ đề tiếng Việt đồng bộ với lời nói và dịch cả lời nhắc trên màn hình, nhật ký ký ức lẫn mục tiêu nhiệm vụ.
 
-**Bản xem trước** · Hiện bạn có thể xem ảnh chụp trong game và đọc thử bản dịch bên dưới. Dự án chưa phát hành bộ cài.
+## Cài đặt
+
+Bản Việt hóa miễn phí dành cho **Assassin's Creed 1 – Director’s Cut Edition v1.02** trên Windows. Bạn cần cài sẵn trò chơi. Bộ cài đã tích hợp phông chữ, phụ đề và giao diện tiếng Việt.
+
+1. Thoát hẳn trò chơi rồi tải [`AC1_VietHoa_Setup.exe`](https://github.com/NhinQuanhLanCuoi9999/ac1-vi/releases/download/v1.0.2/AC1_VietHoa_Setup.exe).
+2. Chạy bộ cài và chọn thư mục chứa `AssassinsCreed_Dx9.exe` hoặc `AssassinsCreed_Dx10.exe`.
+3. Ở bước 4, chọn thêm **Detection INI** nếu muốn Việt hóa cả công cụ cấu hình. Nhấn **Cài đặt** ở màn hình xác nhận rồi mở game như bình thường.
+
+**Gỡ bản Việt hóa** bằng cách thoát game, mở lại bộ cài và chọn **Gỡ bản Việt hóa đã cài bằng trình này** ở bước 1.
+
+[Xem ghi chú phát hành và mã SHA-256 của bộ cài](https://github.com/NhinQuanhLanCuoi9999/ac1-vi/releases/tag/v1.0.2)
 
 ## Phụ đề
 
